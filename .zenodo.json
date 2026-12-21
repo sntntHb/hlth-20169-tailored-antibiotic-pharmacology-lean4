@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20169: Tailored Antibiotic Pharmacology, PK/PD AUC/MIC Target Attainment, and TDM Stewardship",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20169: Tailored Antibiotic Pharmacology (Federico Pea, Front. Antibiotics 2022)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "antimicrobial-stewardship",
+    "pharmacology",
+    "tdm",
+    "hlth-20169"
+  ]
+}
