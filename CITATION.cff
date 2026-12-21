@@ -8,6 +8,7 @@ authors:
 repository-code: "https://github.com/sntntHb/hlth-20169-tailored-antibiotic-pharmacology-lean4"
 license: MIT
 version: "1.0.0"
+doi: "10.5281/zenodo.25489272"
 date-released: "2026-12-21"
 keywords:
   - lean4
