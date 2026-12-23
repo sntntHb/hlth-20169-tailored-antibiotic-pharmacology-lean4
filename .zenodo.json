@@ -1,11 +1,11 @@
 {
-  "title": "Pure Lean 4 Formal Resolution of HLTH-20169: Tailored Antibiotic Pharmacology, PK/PD AUC/MIC Target Attainment, and TDM Stewardship",
-  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20169: Tailored Antibiotic Pharmacology (Federico Pea, Front. Antibiotics 2022)",
+  "title": "Lean 4 Elementary Ordered-Field Quantitative Model Inspired by HLTH-20169: Tailored Antibiotic Pharmacology, PK/PD AUC/MIC Target Attainment, and TDM Stewardship",
+  "description": "<p>This repository provides an elementary Lean 4 ordered-field quantitative accounting template inspired by <strong>HLTH-20169</strong> (Federico Pea, <em>Grand challenge in antibiotic pharmacology: A major step toward tailored antimicrobial treatment in very complex clinical scenarios of infectious risk management</em>, <em>Frontiers in Antibiotics</em>, 2022, DOI: 10.3389/frabi.2022.1016760), illustrating basic algebraic and monotonicity relationships applied to terminology from <strong>Tailored Antibiotic Pharmacology, PK/PD AUC/MIC Target Attainment, and TDM Stewardship</strong>. Scope note: these theorems are elementary algebraic identities and monotonicity properties over an arbitrary ordered field and do not resolve the underlying clinical, empirical, or public-health open questions discussed in the cited paper.</p><p>Over an arbitrary ordered field <code>K</code>, 4 main theorems are proved: (1) <code>pkpd_auc_mic_target_attainment_threshold</code> (pkpd auc mic target attainment threshold) establishes <code>T &lt; (Dose / CL) / MIC ↔ T · CL · MIC &lt; Dose</code>; (2) <code>tdm_therapeutic_window_toxicity_reduction</code> (tdm therapeutic window toxicity reduction) establishes <code>0 &lt; (t0 − t1) · cTox − cTDM ↔ cTDM &lt; (t0 − t1) · cTox</code>; (3) <code>stewardship_resistance_selection_bound</code> shows that for cohort scale <code>r &gt; 0</code>, lowering the adverse rate from <code>d0</code> to <code>d1</code> (<code>d1 &lt; d0</code>) yields an exact reduction of <code>r(d0 − d1) &gt; 0</code>; (4) <code>icu_antimicrobial_stewardship_aggregate</code> proves that across <code>n</code> weighted strata (<code>N(i) ≥ 0</code>, <code>∑ N(i) &gt; 0</code>), uniform per-stratum gains strictly raise the weighted aggregate (<code>finSum (fun i =&gt; N i · p0 i) &lt; finSum (fun i =&gt; N i · p1 i)</code>). A concrete exact-rational witness <code>tailored_antibiotic_witness</code> over <code>RatQ</code> verifies <code>Dose = 2000, CL = 4, MIC = 1, T = 400</code> satisfying <code>T &lt; (Dose / CL) / MIC ∧ T·CL·MIC &lt; Dose</code>.</p><p>All proofs are machine-checked in <code>TailoredAntibioticPharmacologyResolution.lean</code> (1,172 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent 5,000-trial exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20169-tailored-antibiotic-pharmacology-lean4.</p>",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
     {
-      "name": "sntntHb"
+      "name": "Takeyama, Keito"
     }
   ],
   "keywords": [
@@ -15,5 +15,12 @@
     "pharmacology",
     "tdm",
     "hlth-20169"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.3389/frabi.2022.1016760",
+      "relation": "references",
+      "scheme": "doi"
+    }
   ]
 }

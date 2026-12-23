@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-title: "Pure Lean 4 Formal Resolution of HLTH-20169: Tailored Antibiotic Pharmacology, PK/PD AUC/MIC Target Attainment, and TDM Stewardship"
+title: "Lean 4 Elementary Ordered-Field Quantitative Model Inspired by HLTH-20169: Tailored Antibiotic Pharmacology, PK/PD AUC/MIC Target Attainment, and TDM Stewardship"
 message: "If you use this Lean 4 formalization or verification suite, please cite it as below."
 type: software
 authors:
-  - alias: sntntHb
-    name: sntntHb
+  - family-names: "Takeyama"
+    given-names: "Keito"
 repository-code: "https://github.com/sntntHb/hlth-20169-tailored-antibiotic-pharmacology-lean4"
 license: MIT
 version: "1.0.0"
